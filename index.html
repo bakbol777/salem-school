@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="kk">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Salem School</title>
+    <meta
+      name="description"
+      content="Salem School - тілдік курстар, мектеп пәндері және жеке дайындық ұсынатын білім орталығы."
+      data-i18n-attr="content:meta.description"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <svg class="icon-sprite" aria-hidden="true">
+      <symbol id="icon-arrow" viewBox="0 0 24 24">
+        <path d="M5 12h14"></path>
+        <path d="m13 6 6 6-6 6"></path>
+      </symbol>
+      <symbol id="icon-book" viewBox="0 0 24 24">
+        <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+        <path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5z"></path>
+      </symbol>
+      <symbol id="icon-brain" viewBox="0 0 24 24">
+        <path d="M9 4a3 3 0 0 0-3 3v1a3 3 0 0 0-2 5.2A3 3 0 0 0 7 18h2"></path>
+        <path d="M15 4a3 3 0 0 1 3 3v1a3 3 0 0 1 2 5.2A3 3 0 0 1 17 18h-2"></path>
+        <path d="M9 4v16"></path>
+        <path d="M15 4v16"></path>
+        <path d="M9 9h6"></path>
+        <path d="M9 14h6"></path>
+      </symbol>
+      <symbol id="icon-calendar" viewBox="0 0 24 24">
+        <path d="M8 2v4"></path>
+        <path d="M16 2v4"></path>
+        <rect x="3" y="5" width="18" height="16" rx="2"></rect>
+        <path d="M3 10h18"></path>
+      </symbol>
+      <symbol id="icon-chart" viewBox="0 0 24 24">
+        <path d="M4 19V5"></path>
+        <path d="M4 19h16"></path>
+        <path d="m7 15 4-4 3 3 5-7"></path>
+      </symbol>
+      <symbol id="icon-check" viewBox="0 0 24 24">
+        <path d="m20 6-11 11-5-5"></path>
+      </symbol>
+      <symbol id="icon-credit" viewBox="0 0 24 24">
+        <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+        <path d="M3 10h18"></path>
+      </symbol>
+      <symbol id="icon-file" viewBox="0 0 24 24">
+        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+        <path d="M14 2v6h6"></path>
+        <path d="M8 13h8"></path>
+        <path d="M8 17h5"></path>
+      </symbol>
+      <symbol id="icon-globe" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="10"></circle>
+        <path d="M2 12h20"></path>
+        <path d="M12 2a15.3 15.3 0 0 1 0 20"></path>
+        <path d="M12 2a15.3 15.3 0 0 0 0 20"></path>
+      </symbol>
+      <symbol id="icon-graduation" viewBox="0 0 24 24">
+        <path d="m22 10-10-5-10 5 10 5 10-5z"></path>
+        <path d="M6 12v5c3 2 9 2 12 0v-5"></path>
+      </symbol>
+      <symbol id="icon-language" viewBox="0 0 24 24">
+        <path d="M4 5h8"></path>
+        <path d="M8 5v14"></path>
+        <path d="m4 19 4-8 4 8"></path>
+        <path d="M14 11h6"></path>
+        <path d="M17 8v3"></path>
+        <path d="M15 19c3-1.5 5-4 5-8"></path>
+      </symbol>
+      <symbol id="icon-message" viewBox="0 0 24 24">
+        <path d="M21 15a4 4 0 0 1-4 4H8l-5 3V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4z"></path>
+      </symbol>
+      <symbol id="icon-monitor" viewBox="0 0 24 24">
+        <rect x="3" y="4" width="18" height="12" rx="2"></rect>
+        <path d="M8 20h8"></path>
+        <path d="M12 16v4"></path>
+      </symbol>
+      <symbol id="icon-play" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="10"></circle>
+        <path d="m10 8 6 4-6 4z"></path>
+      </symbol>
+      <symbol id="icon-target" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9"></circle>
+        <circle cx="12" cy="12" r="5"></circle>
+        <circle cx="12" cy="12" r="1"></circle>
+      </symbol>
+      <symbol id="icon-users" viewBox="0 0 24 24">
+        <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+        <circle cx="9" cy="7" r="4"></circle>
+        <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+        <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+      </symbol>
+      <symbol id="icon-video" viewBox="0 0 24 24">
+        <rect x="3" y="6" width="13" height="12" rx="2"></rect>
+        <path d="m16 10 5-3v10l-5-3z"></path>
+      </symbol>
+    </svg>
+
+    <header class="site-header" data-header>
+      <a class="brand" href="#home" aria-label="Salem School басты беті" data-i18n-attr="aria-label:brand.aria">
+        <img class="brand-logo" src="assets/salem-school-logo.png" alt="" />
+        <span>Salem School</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Мәзірді ашу" data-nav-toggle data-i18n-attr="aria-label:nav.open">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav" data-nav>
+        <a href="#about" data-i18n="nav.about">Біз туралы</a>
+        <a href="#directions" data-i18n="nav.directions">Бағыттар</a>
+        <a href="#courses" data-i18n="nav.courses">Курстар</a>
+        <a href="#learning" data-i18n="nav.learning">Оқу форматы</a>
+        <a href="#contacts" data-i18n="nav.contacts">Байланыс</a>
+      </nav>
+      <div class="language-switcher" aria-label="Language selector">
+        <button type="button" class="is-active" data-lang="kk">Қаз</button>
+        <button type="button" data-lang="ru">Рус</button>
+        <button type="button" data-lang="zh">中文</button>
+        <button type="button" data-lang="en">Eng</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home" aria-label="Salem School">
+        <img class="hero-image" src="assets/salem-school-hero.png" alt="Salem School оқушылары мен мұғалімі" data-i18n-attr="alt:hero.imageAlt" />
+        <div class="hero-overlay"></div>
+        <img class="hero-seal" src="assets/salem-school-logo.png" alt="" />
+        <div class="hero-content">
+          <p class="eyebrow" data-i18n="hero.eyebrow">ESTD 2023</p>
+          <h1>Salem School</h1>
+          <p class="hero-copy" data-i18n="hero.copy">
+            Тіл үйрену, мектеп пәндерін күшейту және жеке нәтижеге жету үшін құрылған білім орталығы.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#contacts">
+              <svg class="button-icon"><use href="#icon-message"></use></svg>
+              <span data-i18n="hero.primary">Өтінім қалдыру</span>
+            </a>
+            <a class="button secondary" href="#courses">
+              <svg class="button-icon"><use href="#icon-arrow"></use></svg>
+              <span data-i18n="hero.secondary">Курстарды көру</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="stats-band" aria-label="Salem School көрсеткіштері" data-i18n-attr="aria-label:stats.aria">
+        <div class="stat">
+          <svg class="stat-icon"><use href="#icon-graduation"></use></svg>
+          <strong>2023</strong>
+          <span data-i18n="stats.year">құрылған жыл</span>
+        </div>
+        <div class="stat">
+          <svg class="stat-icon"><use href="#icon-monitor"></use></svg>
+          <strong>Online</strong>
+          <span data-i18n="stats.format">оқу форматы</span>
+        </div>
+        <div class="stat">
+          <svg class="stat-icon"><use href="#icon-users"></use></svg>
+          <strong>5</strong>
+          <span data-i18n="stats.group">топтағы ең көп оқушы</span>
+        </div>
+        <div class="stat">
+          <svg class="stat-icon"><use href="#icon-target"></use></svg>
+          <strong>59¥</strong>
+          <span data-i18n="stats.trial">сынақ сабақ</span>
+        </div>
+      </section>
+
+      <section class="section split" id="about">
+        <div>
+          <p class="eyebrow" data-i18n="about.eyebrow">Біз туралы</p>
+          <h2 data-i18n="about.title">Salem School - тіл мен білімді жүйелі үйрететін орталық</h2>
+        </div>
+        <div class="section-copy">
+          <p data-i18n="about.p1">
+            Salem School — Қытайдағы этникалық қазақтар және өзге де аудиторияға арналған заманауи онлайн білім беру платформасы.
+          </p>
+          <p data-i18n="about.p2">
+            Біз тіл үйренуге, халықаралық емтиханға дайындалуға және Қазақстандағы оқу жүйесіне бейімделуге көмектесеміз.
+          </p>
+        </div>
+      </section>
+
+      <section class="section innovation-section" id="innovation">
+        <div class="innovation-copy">
+          <p class="eyebrow" data-i18n="innovation.eyebrow">Инновациялық оқу</p>
+          <h2 data-i18n="innovation.title">Онлайн сабақ, цифрлық материал және жеке прогресс бір жүйеде</h2>
+          <p data-i18n="innovation.copy">
+            Salem School оқушыға сабаққа кіруді, материал алуды, үй тапсырмасын орындауды және прогресті бақылауды түсінікті онлайн тәжірибеге жинайды.
+          </p>
+          <div class="innovation-points">
+            <div>
+              <svg class="icon"><use href="#icon-video"></use></svg>
+              <span data-i18n="innovation.point1">Live сабақтар</span>
+            </div>
+            <div>
+              <svg class="icon"><use href="#icon-chart"></use></svg>
+              <span data-i18n="innovation.point2">Деңгей диагностикасы</span>
+            </div>
+            <div>
+              <svg class="icon"><use href="#icon-file"></use></svg>
+              <span data-i18n="innovation.point3">PPT, PDF, видео</span>
+            </div>
+          </div>
+        </div>
+        <figure class="innovation-media">
+          <img src="assets/online-learning-visual.png" alt="Salem School онлайн сабақ визуалы" data-i18n-attr="alt:innovation.imageAlt" />
+        </figure>
+      </section>
+
+      <section class="section" id="directions">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="directions.eyebrow">Бағыттар</p>
+          <h2 data-i18n="directions.title">Қытайдағы оқушыға Қазақстан білім жүйесіне жақындайтын жол</h2>
+        </div>
+        <div class="program-grid">
+          <article class="program-card">
+            <svg class="card-icon"><use href="#icon-language"></use></svg>
+            <span>01</span>
+            <h3 data-i18n="directions.languages.title">Тіл курстары</h3>
+            <p data-i18n="directions.languages.text">Қазақ, орыс және ағылшын тілдері: әліпбиден бастап сөйлеу, жазу, оқу және грамматикаға дейін.</p>
+          </article>
+          <article class="program-card">
+            <svg class="card-icon"><use href="#icon-target"></use></svg>
+            <span>02</span>
+            <h3 data-i18n="directions.exams.title">Емтиханға дайындық</h3>
+            <p data-i18n="directions.exams.text">IELTS, SAT, ҰБТ және NUET бағыттары бойынша деңгей анықтау, жоспар құру және жүйелі дайындық.</p>
+          </article>
+          <article class="program-card">
+            <svg class="card-icon"><use href="#icon-graduation"></use></svg>
+            <span>03</span>
+            <h3 data-i18n="directions.schools.title">Мектепке түсу</h3>
+            <p data-i18n="directions.schools.text">НЗМ, РФМШ, BIL және Қазақстан мектептеріне бейімделуге арналған дайындық бағыты.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section course-section" id="courses">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="courses.eyebrow">Курстар</p>
+          <h2 data-i18n="courses.title">Нақты формат, ұзақтық және бағалар</h2>
+        </div>
+        <div class="course-grid">
+          <article class="course-card">
+            <svg class="course-icon"><use href="#icon-language"></use></svg>
+            <span data-i18n="courses.kazakh.badge">Топтық және жеке</span>
+            <h3 data-i18n="courses.kazakh.title">Қазақ тілі</h3>
+            <p data-i18n="courses.kazakh.text">Кирилл әліпбиі, базалық грамматика, жылдам оқу және сауатты жазу. Топтық курс: аптасына 4 сабақ, айына 16 сабақ, 40 минут, 679 юань.</p>
+          </article>
+          <article class="course-card">
+            <svg class="course-icon"><use href="#icon-globe"></use></svg>
+            <span data-i18n="courses.russian.badge">Қытайша түсіндіру</span>
+            <h3 data-i18n="courses.russian.title">Орыс тілі</h3>
+            <p data-i18n="courses.russian.text">0-ден бастап әліпби, дыбыстау, күнделікті қарым-қатынас және грамматика. Топтық курс: аптасына 3 сабақ, айына 12 сабақ, 50 минут, 895 юань.</p>
+          </article>
+          <article class="course-card">
+            <svg class="course-icon"><use href="#icon-book"></use></svg>
+            <span data-i18n="courses.english.badge">Деңгей бойынша</span>
+            <h3 data-i18n="courses.english.title">Ағылшын тілі</h3>
+            <p data-i18n="courses.english.text">Алдымен тест алынып, оқушы деңгейіне сай топқа бөлінеді. Топта ең көбі 5 оқушы, жеке оқу форматы да бар.</p>
+          </article>
+          <article class="course-card">
+            <svg class="course-icon"><use href="#icon-chart"></use></svg>
+            <span data-i18n="courses.ielts.badge">Емтихан</span>
+            <h3>IELTS</h3>
+            <p data-i18n="courses.ielts.text">Топтық формат: аптасына 6 сабақ, 12 сабақтық блок, әр сабақ 50 минут. Бағасы: 1299 юань.</p>
+          </article>
+          <article class="course-card">
+            <svg class="course-icon"><use href="#icon-target"></use></svg>
+            <span data-i18n="courses.ent.badge">Қазақстанға дайындық</span>
+            <h3 data-i18n="courses.ent.title">ҰБТ</h3>
+            <p data-i18n="courses.ent.text">Алдын ала тест алынып, тақырыптар қытайша түсіндіріледі. Қытайда жүріп Қазақстан емтиханына дайындалуға мүмкіндік береді.</p>
+          </article>
+          <article class="course-card">
+            <svg class="course-icon"><use href="#icon-graduation"></use></svg>
+            <span data-i18n="courses.soon.badge">Жақында</span>
+            <h3 data-i18n="courses.soon.title">SAT / NUET / НЗМ / РФМШ / BIL</h3>
+            <p data-i18n="courses.soon.text">Бұл бағыттар іске асыруға дайындық процесінде. Толық ақпарат жақында жаңартылады.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section feature-band">
+        <div class="feature-text">
+          <p class="eyebrow" data-i18n="features.eyebrow">Артықшылықтар</p>
+          <h2 data-i18n="features.title">Неге Salem School?</h2>
+        </div>
+        <div class="feature-list">
+          <div>
+            <svg class="feature-icon"><use href="#icon-message"></use></svg>
+            <h3 data-i18n="features.chinese.title">Қытай тіліндегі қолдау</h3>
+            <p data-i18n="features.chinese.text">Бастапқы кезеңде түсіндіру қытай және қазақ тілдерінің басымдықтары бойынша беріледі.</p>
+          </div>
+          <div>
+            <svg class="feature-icon"><use href="#icon-video"></use></svg>
+            <h3 data-i18n="features.online.title">Онлайн және икемді</h3>
+            <p data-i18n="features.online.text">Сабақ Tencent Meeting немесе Google Meet арқылы өтеді, кесте оқушы мен мұғалімге ыңғайлы уақытқа келісіледі.</p>
+          </div>
+          <div>
+            <svg class="feature-icon"><use href="#icon-globe"></use></svg>
+            <h3 data-i18n="features.kzsystem.title">Қазақстан жүйесін білеміз</h3>
+            <p data-i18n="features.kzsystem.text">Оқушыны Қазақстандағы оқу жүйесіне, емтихандарға және мектеп талаптарына бейімдейміз.</p>
+          </div>
+          <div>
+            <svg class="feature-icon"><use href="#icon-brain"></use></svg>
+            <h3 data-i18n="features.personal.title">Жеке оқу бағдарламасы</h3>
+            <p data-i18n="features.personal.text">Деңгей, мақсат және сұранысқа қарай жеке жоспар құрылады.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section learning-section" id="learning">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="learning.eyebrow">Оқу форматы</p>
+          <h2 data-i18n="learning.title">Сабақ қалай өтеді?</h2>
+        </div>
+        <figure class="learning-visual">
+          <img src="assets/learning-dashboard-visual.png" alt="Salem School оқушы прогресі мен диагностика dashboard визуалы" data-i18n-attr="alt:learning.imageAlt" />
+        </figure>
+        <div class="learning-grid">
+          <article>
+            <svg class="mini-icon"><use href="#icon-monitor"></use></svg>
+            <h3 data-i18n="learning.platform.title">Платформа</h3>
+            <p data-i18n="learning.platform.text">Tencent Meeting (腾讯会议) немесе Google Meet.</p>
+          </article>
+          <article>
+            <svg class="mini-icon"><use href="#icon-play"></use></svg>
+            <h3 data-i18n="learning.recording.title">Сабақ жазбасы</h3>
+            <p data-i18n="learning.recording.text">Иә, сабақ жазбасы беріледі. Қолжетімділік мерзімі: 3 күн.</p>
+          </article>
+          <article>
+            <svg class="mini-icon"><use href="#icon-check"></use></svg>
+            <h3 data-i18n="learning.homework.title">Үй тапсырмасы</h3>
+            <p data-i18n="learning.homework.text">Бір бөлігі автоматты тексеріледі, сонымен қатар мұғалім жеке тексереді.</p>
+          </article>
+          <article>
+            <svg class="mini-icon"><use href="#icon-file"></use></svg>
+            <h3 data-i18n="learning.materials.title">Материалдар</h3>
+            <p data-i18n="learning.materials.text">PPT презентация, PDF және видео материалдар электронды форматта беріледі.</p>
+          </article>
+          <article>
+            <svg class="mini-icon"><use href="#icon-credit"></use></svg>
+            <h3 data-i18n="learning.payment.title">Төлем</h3>
+            <p data-i18n="learning.payment.text">Kaspi, Alipay және WeChat Pay арқылы төлеуге болады.</p>
+          </article>
+          <article>
+            <svg class="mini-icon"><use href="#icon-calendar"></use></svg>
+            <h3 data-i18n="learning.trial.title">Сынақ сабақ</h3>
+            <p data-i18n="learning.trial.text">50 минуттық сынақ сабақ — 59 юань. Бұл уақытты бағалау және сапалы диагностика үшін енгізілген.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section faq-section">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="faq.eyebrow">FAQ</p>
+          <h2 data-i18n="faq.title">Жиі қойылатын сұрақтар</h2>
+        </div>
+        <div class="faq-grid">
+          <article>
+            <svg class="mini-icon"><use href="#icon-language"></use></svg>
+            <h3 data-i18n="faq.language.q">Сабақтар қай тілде өтеді?</h3>
+            <p data-i18n="faq.language.a">Сабақтар қытай және қазақ тілдерінің басымдықтары негізінде түсіндіріледі. Тілдік сабақтарда уақыт өте үйреніп жатқан тіл көбірек қолданылады.</p>
+          </article>
+          <article>
+            <svg class="mini-icon"><use href="#icon-file"></use></svg>
+            <h3 data-i18n="faq.materials.q">Оқу материалы беріле ме?</h3>
+            <p data-i18n="faq.materials.a">Иә, онлайн сабақтарға қатысты материалдар электронды форматта беріледі.</p>
+          </article>
+          <article>
+            <svg class="mini-icon"><use href="#icon-play"></use></svg>
+            <h3 data-i18n="faq.missed.q">Сабақты өткізіп алсам не болады?</h3>
+            <p data-i18n="faq.missed.a">Оқушыға 2 рет өткізіп алған сабағын тегін қайта көруге мүмкіндік беріледі. Одан кейін жазбаны көру үшін қосымша төлем қажет.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contacts">
+        <div>
+          <p class="eyebrow" data-i18n="contact.eyebrow">Байланыс</p>
+          <h2 data-i18n="contact.title">Salem School туралы сөйлесейік</h2>
+          <p class="contact-copy" data-i18n="contact.copy">
+            Өтінім қалдырыңыз, біз сізбен хабарласып, бағыттар, кесте және алғашқы диагностика туралы түсіндіреміз.
+          </p>
+          <div class="contact-meta">
+            <a href="tel:+77082347651">WhatsApp: +7 708 234 76 51</a>
+            <span>WeChat: Salem-School</span>
+            <span>Instagram: salem.schooll</span>
+          </div>
+        </div>
+        <form class="contact-form">
+          <label>
+            <span data-i18n="form.name">Аты-жөніңіз</span>
+            <input type="text" name="name" placeholder="Мысалы, Айдана" data-i18n-attr="placeholder:form.namePlaceholder" />
+          </label>
+          <label>
+            <span data-i18n="form.phone">Телефон</span>
+            <input type="tel" name="phone" placeholder="+7 ___ ___ __ __" data-i18n-attr="placeholder:form.phonePlaceholder" />
+          </label>
+          <label>
+            <span data-i18n="form.direction">Қызықтыратын бағыт</span>
+            <select name="grade">
+              <option data-i18n="form.optionKazakh">Қазақ тілі</option>
+              <option data-i18n="form.optionRussian">Орыс тілі</option>
+              <option data-i18n="form.optionEnglish">Ағылшын тілі</option>
+              <option>IELTS</option>
+              <option data-i18n="form.optionEnt">ҰБТ</option>
+              <option>SAT / NUET</option>
+              <option>НЗМ / РФМШ / BIL</option>
+            </select>
+          </label>
+          <button class="button primary" type="submit" data-i18n="form.submit">Жіберу</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>Salem School · ESTD 2023</span>
+      <span data-i18n="footer.tagline">Тіл. Білім. Нәтиже.</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
